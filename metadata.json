@@ -1,0 +1,6 @@
+{
+  "name": "PlanWise — AI Student Study Planner",
+  "description": "An AI-based student study planner for organizing CSE subjects, daily and weekly timetables, assignments, exam preparation, progress charts, reminders, and personalized Gemini study tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
